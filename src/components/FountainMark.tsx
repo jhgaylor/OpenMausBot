@@ -1,4 +1,4 @@
-// Fountain (BinaryBourbon/fountain) — the project ships a raster app icon and
+// Fountain (managoat/fountain) — the project ships a raster app icon and
 // no vector mark, so this is a plain glyph: a basin with three jets of water.
 import { cn } from "@/lib/cn";
 
