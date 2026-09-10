@@ -1,6 +1,6 @@
 # Fountain
 
-[Fountain](https://github.com/BinaryBourbon/fountain) is an optional
+[Fountain](https://github.com/managoat/fountain) is an optional
 OpenMausBot engine, and the one engine whose agents do **not** run on your
 machine. OpenMausBot spawns `fountain acp` — the Fountain CLI's
 [Agent Client Protocol](https://agentclientprotocol.com) adapter — which
@@ -10,9 +10,9 @@ other engines; what differs is where the agent lives.
 
 ## Setup
 
-1. Install the CLI: `brew install BinaryBourbon/tap/fountain` (or a release
+1. Install the CLI: `brew install managoat/tap/fountain` (or a release
    binary from the
-   [releases page](https://github.com/BinaryBourbon/fountain/releases)).
+   [releases page](https://github.com/managoat/fountain/releases)).
 2. Sign in: `fountain auth login`. Point it at your own instance first with
    `FOUNTAIN_BASE_URL=https://your-fountain.example fountain auth login`.
 3. Restart OpenMausBot (or refresh Settings → Engines). Fountain appears in
@@ -80,12 +80,12 @@ frame it.
   computer it cannot reach.
 - **No approval cards yet.** Permission requests are not forwarded by
   `fountain acp` (sandboxed runtimes run under their own permission mode,
-  [fountain#643](https://github.com/BinaryBourbon/fountain/issues/643)).
+  [fountain#643](https://github.com/managoat/fountain/issues/643)).
   "Auto mode" changes nothing for this engine.
 - **No reasoning-effort control.** The agent's model and settings belong to
   Fountain.
 - **A `gemini`-runtime agent** does not speak ACP and is left out of the
-  picker ([fountain#659](https://github.com/BinaryBourbon/fountain/issues/659)).
+  picker ([fountain#659](https://github.com/managoat/fountain/issues/659)).
 
 ## Testing
 

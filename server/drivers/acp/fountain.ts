@@ -1,5 +1,5 @@
 // Fountain — `fountain acp`, the ACP stdio adapter of the Fountain CLI
-// (https://github.com/BinaryBourbon/fountain). Unlike every other ACP
+// (https://github.com/managoat/fountain). Unlike every other ACP
 // harness here the agent does NOT run on this machine: `fountain acp` is a
 // window onto a conversation running in a sandbox on your Fountain instance.
 // That changes three things about the driver:
@@ -135,10 +135,10 @@ export function createFountainAgentDriver(run: FountainCliRunner = runFountainCl
     loginNote: "Fountain CLI is not signed in — run `fountain auth login`",
     install: {
       command: {
-        darwin: "brew install BinaryBourbon/tap/fountain",
-        linux: "brew install BinaryBourbon/tap/fountain",
+        darwin: "brew install managoat/tap/fountain",
+        linux: "brew install managoat/tap/fountain",
       },
-      docsUrl: "https://github.com/BinaryBourbon/fountain/blob/main/docs/cli.md",
+      docsUrl: "https://github.com/managoat/fountain/blob/main/docs/cli.md",
       signInCommand: "fountain auth login",
     },
     mcp: { agents: false, computer: false, composio: false },
